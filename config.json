@@ -1,0 +1,26 @@
+{
+  "trigger_phrases": [
+    "hands up",
+    "raise your hand",
+    "raise your hands",
+    "show of hands",
+    "put your hands",
+    "put your hand up",
+    "put your hands up",
+    "see some hands",
+    "can I see some hands"
+  ],
+  "input_device": "BlackHole 2ch",
+  "model_path": "models/vosk-model-small-en-us-0.15",
+  "browser": "Brave Browser",
+  "trigger_method": "keystroke",
+  "trigger_on_partial": true,
+  "stable_blocks": 2,
+  "short_phrase_blocks": 4,
+  "min_confidence": 0.7,
+  "cooldown_seconds": 8.0,
+  "require_meet_tab": true,
+  "meet_poll_seconds": 3.0,
+  "block_seconds": 0.05,
+  "log_file": "~/Library/Logs/gmeet-handsup.log"
+}

@@ -1,0 +1,15 @@
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+*.egg-info/
+
+# Vosk models (downloaded by scripts/setup.sh, ~40 MB)
+models/
+
+# Logs
+*.log
+
+# macOS
+.DS_Store

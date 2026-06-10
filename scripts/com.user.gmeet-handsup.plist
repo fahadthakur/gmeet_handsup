@@ -1,0 +1,29 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<!--
+  LaunchAgent to run gmeet-handsup at login.
+  1. Replace __REPO__ below with the absolute path to this repository.
+  2. cp scripts/com.user.gmeet-handsup.plist ~/Library/LaunchAgents/
+  3. launchctl load ~/Library/LaunchAgents/com.user.gmeet-handsup.plist
+-->
+<plist version="1.0">
+<dict>
+  <key>Label</key>
+  <string>com.user.gmeet-handsup</string>
+  <key>ProgramArguments</key>
+  <array>
+    <string>__REPO__/.venv/bin/python</string>
+    <string>-m</string>
+    <string>handsup.main</string>
+    <string>--no-ui</string>
+  </array>
+  <key>WorkingDirectory</key>
+  <string>__REPO__</string>
+  <key>RunAtLoad</key>
+  <true/>
+  <key>KeepAlive</key>
+  <true/>
+  <key>StandardErrorPath</key>
+  <string>/tmp/gmeet-handsup.err</string>
+</dict>
+</plist>

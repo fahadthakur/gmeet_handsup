@@ -1,0 +1,5 @@
+vosk>=0.3.44
+sounddevice>=0.4.6
+numpy>=1.26
+rumps>=0.4.0
+pyobjc-framework-Quartz>=10.0
